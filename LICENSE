@@ -1,0 +1,12 @@
+# TrustContrast Licensing
+
+This repository uses a dual license structure standard for open ML dataset and benchmark releases:
+
+1. **Dataset (`data/`, `hf_export/`, `schema/`):**
+   Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+   You are free to share and adapt the dataset for any purpose, including commercial and academic use, provided appropriate credit is given (see `CITATION.bib`).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. **Source Code (`trustcontrast/`, `scripts/`, `tests/`):**
+   Licensed under the **Apache License, Version 2.0**.
+   Full text: https://www.apache.org/licenses/LICENSE-2.0
