@@ -112,11 +112,8 @@ Pairs are constructed via **Structured LLM-Assisted Minimal-Contrast Synthesis**
 ## Usage
 ```python
 from datasets import load_dataset
-ds = load_dataset("json", data_files={{
-    "train": "train.jsonl",
-    "validation": "validation.jsonl",
-    "test": "test.jsonl",
-}})
+
+ds = load_dataset("samed/TrustContrast")
 ```
 
 ## Citation

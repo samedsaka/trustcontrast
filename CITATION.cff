@@ -8,7 +8,7 @@ authors:
     email: samed@erciyes.edu.tr
     affiliation: "Erciyes University"
 repository-code: "https://github.com/samedsaka/trustcontrast"
-url: "https://github.com/samedsaka/trustcontrast"
+url: "https://huggingface.co/datasets/samed/TrustContrast"
 license: MIT
 version: "2.0.0"
 date-released: "2026-12-29"

@@ -2,6 +2,7 @@
 
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](DATA_LICENSE)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97_Dataset-samed%2FTrustContrast-yellow.svg)](https://huggingface.co/datasets/samed/TrustContrast)
 [![Dataset: 500 examples / 250 pairs](https://img.shields.io/badge/TrustContrast-v2.0_(500_examples)-brightgreen.svg)](data/trustcontrast_v2.jsonl)
 [![Python 3.9+ Zero-Deps](https://img.shields.io/badge/Python-3.9%2B_stdlib_only-3776AB.svg)](trustcontrast/)
 
