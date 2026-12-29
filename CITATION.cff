@@ -9,6 +9,7 @@ authors:
     affiliation: "Erciyes University"
 repository-code: "https://github.com/samedsaka/trustcontrast"
 url: "https://huggingface.co/datasets/samed/TrustContrast"
+doi: "10.5281/zenodo.25766177"
 license: MIT
 version: "2.0.0"
 date-released: "2026-12-29"

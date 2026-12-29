@@ -122,6 +122,9 @@ ds = load_dataset("samed/TrustContrast")
   title        = {{TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems}},
   author       = {{Samed Saka}},
   year         = {{2026}},
+  publisher    = {{Zenodo}},
+  doi          = {{10.5281/zenodo.25766177}},
+  url          = {{https://doi.org/10.5281/zenodo.25766177}},
   howpublished = {{\\url{{https://github.com/samedsaka/trustcontrast}}}}
 }}
 ```

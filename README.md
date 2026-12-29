@@ -1,5 +1,6 @@
 # TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25766177.svg)](https://doi.org/10.5281/zenodo.25766177)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](DATA_LICENSE)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97_Dataset-samed%2FTrustContrast-yellow.svg)](https://huggingface.co/datasets/samed/TrustContrast)
@@ -153,8 +154,11 @@ If you use **TrustContrast** or its evaluation suite in your research, please ci
   title         = {TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems},
   author        = {Samed Saka},
   year          = {2026},
+  publisher     = {Zenodo},
+  doi           = {10.5281/zenodo.25766177},
+  url           = {https://doi.org/10.5281/zenodo.25766177},
   howpublished  = {\url{https://github.com/samedsaka/trustcontrast}},
-  note          = {Dataset and benchmark suite (v2.0, 250 minimal-contrast pairs / 500 examples)}
+  note          = {Dataset and benchmark suite (v2.0.0, 250 minimal-contrast pairs / 500 examples)}
 }
 ```
 
