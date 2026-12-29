@@ -47,7 +47,7 @@
     "test": 200
   },
   "verification_status": {
-    "human_verified": 500
+    "approved": 500
   },
   "warnings": []
 }

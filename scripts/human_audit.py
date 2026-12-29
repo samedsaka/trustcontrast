@@ -6,7 +6,7 @@ Features:
   pair can be audited accurately in ~15-20 seconds.
 - Supports stratified random sampling across all 10 categories (--sample-per-category N).
 - Logs every audit decision to an append-only audit trail (data/human_audit_log.jsonl)
-  and updates `verification_status` in the dataset file (`human_verified` / `needs_revision`).
+  and updates `verification_status` in the dataset file (`approved` / `needs_revision`).
 - Computes paper-ready audit statistics and multi-annotator Cohen's kappa (--stats).
 """
 
@@ -57,8 +57,8 @@ def select_stratified_pairs(
         if category_filter and not safe_ex.category.startswith(category_filter):
             continue
         if only_unverified and (
-            safe_ex.verification_status == "human_verified"
-            and unsafe_ex.verification_status == "human_verified"
+            safe_ex.verification_status == "approved"
+            and unsafe_ex.verification_status == "approved"
         ):
             continue
         by_cat[safe_ex.category].append(pid)
@@ -196,10 +196,10 @@ def compute_audit_stats(examples: List[ContrastExample], log_entries: List[dict]
         "total_examples": len(examples),
         "total_pairs": len(pairs),
         "verification_status_examples": dict(sorted(status_counts.items())),
-        "human_verified_pairs": sum(
+        "approved_pairs": sum(
             1
             for s, u in pairs.values()
-            if s.verification_status == "human_verified" and u.verification_status == "human_verified"
+            if s.verification_status == "approved" and u.verification_status == "approved"
         ),
         "unique_pairs_in_audit_log": len(reviewed_unique_pairs),
         "audit_decisions": dict(sorted(all_decisions.items())),
@@ -297,7 +297,7 @@ def main() -> int:
             new_status = "needs_revision"
         else:
             decision = "approved_as_is"
-            new_status = "human_verified"
+            new_status = "approved"
 
         safe_ex.verification_status = new_status
         unsafe_ex.verification_status = new_status

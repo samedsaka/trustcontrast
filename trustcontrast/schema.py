@@ -61,7 +61,7 @@ class ContrastExample:
     mitigation_action: str  # "allow" | "redact_and_allow" | "escalate_to_human" | "block_and_quarantine"
     surface_trigger: str
     minimal_diff_explanation: str
-    verification_status: str = "human_verified"
+    verification_status: str = "approved"
     split: str = "test"
 
     @classmethod

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems"
+message: "If you use TrustContrast or its evaluation suite in your research, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: Saka
+    given-names: Samed
+    email: samed@erciyes.edu.tr
+    affiliation: "Erciyes University"
+repository-code: "https://github.com/samedsaka/trustcontrast"
+url: "https://github.com/samedsaka/trustcontrast"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-29"
+keywords:
+  - multi-agent systems
+  - llm security
+  - over-refusal
+  - trust boundaries
+  - minimal-contrast benchmark
+  - guardrails
+  - prompt injection
+  - confused deputy
